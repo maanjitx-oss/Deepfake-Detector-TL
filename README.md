@@ -61,3 +61,99 @@ AI-generated faces and deepfake videos are everywhere today. In this project, yo
 - [ ]  End-to-end face-extraction + Real/Fake classification pipeline (image + short video)
 - [ ]  Deployed Streamlit / HuggingFace Spaces web app
 - [ ]  GitHub repo with accuracy notes + 2-minute demo video
+
+
+---
+
+## Individual Project Implementation
+
+**Developer:** Manjeet
+**GitHub:** maanjitx-oss
+**Project:** Deepfake Detection - Image and Video Analyzer
+**Status:** In Development
+
+## Project Objective
+
+To develop an AI-based application that analyzes
+images and short videos to identify potentially
+real or manipulated facial content using
+deep learning and transfer learning.
+
+## Proposed Methodology
+
+### 1. Environment Setup
+- Python
+- Google Colab
+- Git and GitHub
+- PyTorch
+- OpenCV
+
+### 2. Data Collection
+- Collect publicly available deepfake datasets.
+- Organize real and fake samples.
+- Prepare training and evaluation data if needed.
+
+### 3. Data Preprocessing
+- Extract frames from videos.
+- Detect and crop human faces.
+- Resize and normalize images.
+
+### 4. Model Implementation
+- Use a pre-trained deepfake detection model.
+- Implement transfer learning if required.
+- Compare model performance.
+
+### 5. Image Detection
+- Upload an image.
+- Detect and analyze facial content.
+- Display Real or Fake prediction with model confidence.
+
+### 6. Video Detection
+- Extract frames from uploaded videos.
+- Analyze detected faces in selected frames.
+- Aggregate frame-level predictions.
+
+### 7. Model Evaluation
+- Accuracy
+- Precision
+- Recall
+- F1 Score
+- Confusion Matrix
+
+### 8. Proposed Innovation
+- Highlight suspicious video frames.
+- Display frame-wise prediction graphs.
+- Provide visual confidence scores.
+
+### 9. Web Application
+- Develop an interactive Streamlit application.
+- Support image and video uploads.
+- Display prediction results.
+
+### 10. Deployment
+- Deploy the application online.
+- Maintain proper GitHub documentation.
+- Prepare a two-minute demonstration video.
+
+## Project Limitations
+
+Model predictions may not always be accurate.
+Results should not be treated as definitive
+proof of media authenticity.
+
+## Development Progress
+
+- [x] Google Colab Setup
+- [x] Git Installation
+- [x] Repository Fork and Clone
+- [x] Branch Creation
+- [x] Git Configuration
+- [ ] Dataset Preparation
+- [ ] Face Detection
+- [ ] Model Implementation
+- [ ] Image Detection
+- [ ] Video Detection
+- [ ] Model Evaluation
+- [ ] Web Application
+- [ ] Deployment
+- [ ] Final Pull Request
